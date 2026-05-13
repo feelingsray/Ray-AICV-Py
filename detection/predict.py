@@ -5,10 +5,10 @@ from ultralytics import YOLO
 def main():
     print("")
 
-    modelV8 = YOLO("yolov8n.pt")
+    modelV8 = YOLO("models/yolov8n.pt")
     print("Model loaded:",modelV8.info())
 
-    modelV11 = YOLO("yolo11n.pt")
+    modelV11 = YOLO("models/yolo11n.pt")
     print("Model loaded",modelV11.info())
 
     model = modelV11

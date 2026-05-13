@@ -4,4 +4,9 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "fastapi>=0.136.1",
+    "paddleocr>=3.5.0",
+    "ultralytics>=8.4.49",
+    "uvicorn>=0.46.0",
+]
